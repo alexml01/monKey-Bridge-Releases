@@ -1,0 +1,45 @@
+{
+  "Product": "MONKey Bridge",
+  "FirmwareVersion": "0.9.3-alpha.84",
+  "Produktstand": "monKey Bridge – Version: 0.9.3-19.1.84 · Alpha",
+  "BuildVersion": "0.9.3-alpha.84+881646e",
+  "BuildID": "881646ed",
+  "GitCommit": "881646ede78960c6677f3f33d80aac3818a84b14",
+  "GitDirty": false,
+  "BuildDate": "2026-11-29T00:02:36.781320236+01:00",
+  "Architecture": "linux/arm64",
+  "SchemaVersion": "1",
+  "MinimumCompatibleVersion": "0.9.3-alpha.84",
+  "ReleaseChannel": "development",
+  "Checksum": "0ad7c6c776a2874c8b9415d568b8cdbd322c78c6d03c84719e8cc6a297298a70",
+  "Signature": "deJge4J7va1G697QobIByc+RKcDVMtcwVTutCRoBnhVpiUwpe1h8SFAQhZzW66uSl3Ppcfg8T5PMozV0WTF5AA==",
+  "KeyID": "dev-2026-09",
+  "MinimumSupportedVersion": "",
+  "MinimumSchemaVersion": "",
+  "TargetSchemaVersion": "",
+  "SupportedOS": null,
+  "SupportedArch": null,
+  "Files": [
+    {
+      "Name": "bridge",
+      "SHA256": "3771c033983e382d3e26a48081223773de79504e1fc6cec0556177de5a14d368"
+    },
+    {
+      "Name": "portal",
+      "SHA256": "a3db86ae97c9506e34efa88b58423ad4c329bc1d7855fb71ddb06e82d001f615"
+    },
+    {
+      "Name": "monkey-system-agent",
+      "SHA256": "608c48ae53533efcfaae00d003afc8efb74e44c3bab323ae51e2483ae9919d89"
+    },
+    {
+      "Name": "monkey-host-migrate",
+      "SHA256": "cfbe0f3e3ef21aea81541751d150a7be7cefaa2fbaa863122ddb1c132fc0f631"
+    },
+    {
+      "Name": "monkey-release-recovery",
+      "SHA256": "28f87e8054016d2d6bba86d74d6582f71f3e44fbe2f781b8a5643c9bd23a48b0"
+    }
+  ],
+  "Artifacts": null
+}

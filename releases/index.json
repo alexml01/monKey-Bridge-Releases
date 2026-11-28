@@ -1187,6 +1187,21 @@
         "Release signiert (dev-2026-09), linux/arm64",
         "Dieser Katalog-Commit selbst loest keine Installation aus - Installation und Browserabnahme auf .222 durch Codex"
       ]
+    },
+    {
+      "version": "0.9.3-alpha.84",
+      "summary": "monKey Bridge - Version: 0.9.3-19.1.84 · Alpha (Build 84, Freigabenummer 2; technische Kennung 0.9.3-alpha.84, Commit 881646ed). D27: ausdruecklich deaktivierte Backends tragen keine aktiven Syncfehler mehr bei (auch ohne URL), historische Fehler bleiben historisch; E1: Backoff fuer Connectivity-Events bei 404/4xx und 429/503; einheitliche Versionsanzeige; Selfstatus-Attribut monkeyBuildIdentity. Agent/Broker/Recovery/Signer-Quellcode/Trust/Rechte unveraendert gegenueber alpha.82. Build 83 verbraucht (abandoned, nie gebaut). Signiert vom Cockpit ueber den regulaeren S-222-Weg auf .222 (dev-2026-09), geprueft gegen unabhaengigen Cockpit-Nachbau (12/12 byteidentisch mit Bridge-Nachbau, pkgcheck 39/0). Angebot ausschliesslich fuer .222 ueber channels/devices/06GS3VRQ5WVTWT5T3J25A95FP4.json.",
+      "features": [
+        "D27 Disabled-Backends: disabled=1 ohne aktive Syncfehler, auch ohne base_url; historische Fehlerbindungen historisch, kein Retry; gemischt aktive OR-Fehler bleiben rot",
+        "E1 Connectivity-Events: Backoff 404/4xx lang, 429/503 kurz, keine Endlosschleife",
+        "Versionierung: Anzeige 'monKey Bridge – Version: 0.9.3-19.1.84 · Alpha'; Build 84 aus build/bridge/84; Freigabenummer approval/bridge/2; technische Kennung flach 0.9.3-alpha.84",
+        "Gates: Linux -race .90 (openremote/store/structurecmd/cmd/bridge) goexit 0, 0 Races; VM 69->71->72->82->84 SUCCESS 5/5; 82->84 Validatorfehler -> ROLLED_BACK auf 82 (Broker/Recovery forward-only auf 84)",
+        "Bekannte, akzeptierte Testabweichung: cmd/portal 2 FAIL (Zeitdiagnose, WLAN) identisch auf Baseline b2232d68, separat zu bereinigen",
+        "Ausschliesslich fuer .222 vorgesehen ueber channels/devices/06GS3VRQ5WVTWT5T3J25A95FP4.json - kein allgemeiner Kanalzeiger, .203/.204 ohne Zeiger",
+        "Build: go1.27.1, CGO_ENABLED=0, GOOS=linux, GOARCH=arm64, go build -trimpath, -ldflags BuildIdentity, sauberer Baum (GitDirty=false)",
+        "Release signiert (dev-2026-09), linux/arm64",
+        "Dieser Katalog-Commit selbst loest keine Installation aus - Installation und Browserabnahme auf .222 durch Codex"
+      ]
     }
   ]
 }
