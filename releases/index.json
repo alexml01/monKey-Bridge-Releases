@@ -1202,6 +1202,24 @@
         "Release signiert (dev-2026-09), linux/arm64",
         "Dieser Katalog-Commit selbst loest keine Installation aus - Installation und Browserabnahme auf .222 durch Codex"
       ]
+    },
+    {
+      "version": "0.9.3-alpha.85",
+      "summary": "monKey Bridge - Version: 0.9.3-19.1.85 · Alpha (Build 85; technische Kennung 0.9.3-alpha.85, Commit cf155299). F1-F6 Enrollment-Reparatur (Fail-closed bei Migration, Wiederanbindung aus vorheriger Anbindung mit Vorschau/Revision/atomarer Bestaetigung, eindeutige Bridge-Asset-Suche, OpenRemote-Pause im Portal, Dublettenliste nur Anzeige) und Register 44 (abgelehnte Connectivity-Events gezielt auf pending, Admin/Audit). Agent/Broker/Recovery-Quellcode/Trust/Rechte unveraendert gegenueber alpha.84. Signiert vom Cockpit ueber den regulaeren S-222-Weg auf .222 (dev-2026-09), geprueft gegen unabhaengigen Cockpit-Nachbau (7/7 byteidentisch, pkgcheck 39/0). Angebot ausschliesslich fuer .222 ueber channels/devices/06GS3VRQ5WVTWT5T3J25A95FP4.json.",
+      "features": [
+        "F1 Fail-closed: keine automatische Neuanlage, solange vorherige Bindungen vorliegen (rebind_pending)",
+        "F2 Wiederanbindung aus vorheriger Anbindung: Vorschau mit Pruefungen, Revision, atomare Bestaetigung, Leseausfall sperrt",
+        "F3 Bridge-Asset-Suche verifiziert (Heartbeat/Contract/Instanz), vorige Bindung bevorzugt",
+        "F4 Portal: OpenRemote-Abgleich pausieren/fortsetzen",
+        "F6 Dublettenliste (nur Anzeige, Original-ID, Datenpunkte)",
+        "Register 44: abgelehnte Connectivity-Events gezielt auf pending (Admin, Audit, Bestaetigung)",
+        "Gates: Linux -race .90 (9 Pakete) 0 Races, cmd/bridge ok; VM 69->71->72->82->84->85 SUCCESS; 84->85 Validatorfehler -> ROLLED_BACK auf 84 (Broker/Recovery forward-only)",
+        "Bekannte, akzeptierte Testabweichung: cmd/portal 4 FAIL vorbestehend (identisch auf alpha.84): 2 Netzwerk-Altbefunde, tzdata im Testcontainer, veraltetes Testfixture SystemAgentPage",
+        "Ausschliesslich fuer .222 vorgesehen ueber channels/devices/06GS3VRQ5WVTWT5T3J25A95FP4.json - kein allgemeiner Kanalzeiger, .203/.204 ohne neuen Zeiger",
+        "Build: go1.27.1, CGO_ENABLED=0, GOOS=linux, GOARCH=arm64, go build -trimpath, -ldflags BuildIdentity, sauberer Baum (GitDirty=false)",
+        "Release signiert (dev-2026-09), linux/arm64",
+        "Dieser Katalog-Commit selbst loest keine Installation aus - Installation und Browserabnahme auf .222 durch Codex"
+      ]
     }
   ]
 }
