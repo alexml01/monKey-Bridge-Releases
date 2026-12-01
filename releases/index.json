@@ -1220,6 +1220,14 @@
         "Release signiert (dev-2026-09), linux/arm64",
         "Dieser Katalog-Commit selbst loest keine Installation aus - Installation und Browserabnahme auf .222 durch Codex"
       ]
+    },
+    {
+      "version": "0.9.3-alpha.86",
+      "summary": "monKey Bridge - Version: 0.9.3-20.1.86 · Alpha (Build 86, erster Build Phase 20 / Run 1; technische Kennung 0.9.3-alpha.86, Commit d3ed8886). B1: Strukturknoten ohne NodeType (monkeyNode.kind leer) werden bei der Wiederanbindung erkannt. Testkorrekturen (Anzeige-Fixture, Dubletten-Flake). Agent/Broker/Recovery-Quellcode/Trust/Rechte unveraendert gegenueber alpha.85. Signiert vom Cockpit ueber den regulaeren S-222-Weg auf .222 (dev-2026-09), geprueft gegen unabhaengigen Cockpit-Nachbau (pkgcheck 39/0), Linux-race 0 Races, VM-Kette B/C PASS. Angebot ausschliesslich fuer .222 ueber channels/devices/06GS3VRQ5WVTWT5T3J25A95FP4.json.",
+      "features": [
+        "B1 Wiederanbindung: Strukturknoten mit leerem monkeyNode.kind gelten als Knoten (Labor auf .222)",
+        "Versionsanzeige Phase 20 / Run 1: 0.9.3-20.1.86 · Alpha"
+      ]
     }
   ]
 }
