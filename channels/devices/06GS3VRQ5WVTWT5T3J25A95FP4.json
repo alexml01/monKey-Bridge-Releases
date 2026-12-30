@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "bridgeId": "06GS3VRQ5WVTWT5T3J25A95FP4",
-  "version": "0.9.3-alpha.86",
+  "version": "0.9.3-alpha.87",
   "channel": "development",
-  "manifestSha256": "0e42fa5525c1e2422ebed37948318a72fc99566e8b44fa500a2ef5821a8aaea9",
-  "sequence": 11,
-  "issuedAt": "2026-12-01T22:29:54.692593773Z",
+  "manifestSha256": "d6fa83d9d2a16ca7953d317ea8cf8c93c044d4ac8896a5ebf0eea3118b055f6c",
+  "sequence": 12,
+  "issuedAt": "2026-12-30T09:51:50.59799109Z",
   "state": "active",
   "keyId": "dev-2026-09",
-  "signature": "gVePGt0npYMSj/scKacJwEAEVZNe3BmIiuyepIqtmGfnkHXn8Qz3E30TZXtMDEW2BAMeTatDqMk5BWGiXepgBQ=="
+  "signature": "uYLbgHZ5T+Nc8jWiTvBrSx8kJdWR7v6ZQtFo5yeLw0JWIuLoNnoh3Ebu1Q2aT9rbOQXrt42NaSs2+BEzg1NIBA=="
 }
