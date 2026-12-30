@@ -1237,6 +1237,13 @@
         "Logs dauerhaft speichern (Schalter im Portal)",
         "Cockpit-Verbindung bleibt bei fehlgeschlagenem neuem Versuch erhalten; gepruefte Reparatur im Portal"
       ]
+    },
+    {
+      "version": "0.9.3-alpha.88",
+      "summary": "monKey Bridge - Version: 0.9.3-20.1.88 · Alpha (Build 88; technische Kennung 0.9.3-alpha.88, Commit d2925c85). Behebt den Verbindungsfehler aus Build 87: Stoerungsmeldungen, Bestaetigung der Cockpit-Verbindung und Abruf der Befehlsschluessel erreichen das Cockpit wieder. Sonst inhaltlich gleich Build 87. Agent- und Broker-Quellcode und Trust unveraendert gegenueber Build 87. Signiert ueber den regulaeren S-222-Weg (dev-2026-09), zwei unabhaengige Bauten bytegleich, Tests auf Zielhardware 5150 bestanden, 0 Fehlschlaege. Update und Rollback auf dem Geraet stehen noch aus. Angebot ausschliesslich fuer .222 ueber channels/devices/06GS3VRQ5WVTWT5T3J25A95FP4.json.",
+      "features": [
+        "Verbindungen zum Cockpit nutzen wieder durchgehend HTTP/1.1 (Fehler aus Build 87 behoben)"
+      ]
     }
   ]
 }
