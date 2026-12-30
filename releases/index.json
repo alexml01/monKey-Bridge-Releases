@@ -1228,6 +1228,15 @@
         "B1 Wiederanbindung: Strukturknoten mit leerem monkeyNode.kind gelten als Knoten (Labor auf .222)",
         "Versionsanzeige Phase 20 / Run 1: 0.9.3-20.1.86 · Alpha"
       ]
+    },
+    {
+      "version": "0.9.3-alpha.87",
+      "summary": "monKey Bridge - Version: 0.9.3-20.1.87 · Alpha (Build 87; technische Kennung 0.9.3-alpha.87, Commit 69229979). Selbstheilung der Netzwerkverbindung, dauerhaftes Protokoll als Schalter, Trennung von aktiver Cockpit-Verbindung und neuem Verbindungsversuch, Go 1.27.5. Agent und Broker erhalten zwei feste Befehle fuer das Protokoll; Trust unveraendert. Signiert ueber den regulaeren S-222-Weg (dev-2026-09), zwei unabhaengige Bauten bytegleich, Volllauf auf Zielhardware 5150 bestanden, 0 Fehlschlaege. Update und Rollback auf dem Geraet stehen noch aus. Angebot ausschliesslich fuer .222 ueber channels/devices/06GS3VRQ5WVTWT5T3J25A95FP4.json.",
+      "features": [
+        "Selbstheilung fuer WLAN, Ethernet, DNS und Verbindungsdienste mit sichtbaren Versuchen",
+        "Logs dauerhaft speichern (Schalter im Portal)",
+        "Cockpit-Verbindung bleibt bei fehlgeschlagenem neuem Versuch erhalten; gepruefte Reparatur im Portal"
+      ]
     }
   ]
 }
