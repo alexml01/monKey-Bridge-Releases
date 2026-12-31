@@ -1244,6 +1244,14 @@
       "features": [
         "Verbindungen zum Cockpit nutzen wieder durchgehend HTTP/1.1 (Fehler aus Build 87 behoben)"
       ]
+    },
+    {
+      "version": "0.9.3-alpha.89",
+      "summary": "monKey Bridge - Version: 0.9.3-20.1.89 · Alpha (Build 89; technische Kennung 0.9.3-alpha.89, Commit 8bf9e164). Build 88 plus zwei Korrekturen: Reine Bestaetigungszeitpunkte loesen beim 15-Minuten-Abgleich keinen Neuaufbau von MQTT-Verbindung und Geraetetreibern mehr aus, und eine irrefuehrende Meldung zum Schluesselabruf entfaellt. Agent- und Broker-Quellcode und Trust unveraendert gegenueber Build 88. Signiert ueber den regulaeren S-222-Weg (dev-2026-09), zwei unabhaengige Bauten bytegleich, Tests auf Zielhardware 5159 bestanden, 0 Fehlschlaege. Update und Rollback auf dem Geraet stehen noch aus. Angebot ausschliesslich fuer .222 ueber channels/devices/06GS3VRQ5WVTWT5T3J25A95FP4.json.",
+      "features": [
+        "Keine unnoetigen Neuverbindungen beim regelmaessigen Abgleich",
+        "Keine irrefuehrende Fehlermeldung mehr beim Schluesselabruf"
+      ]
     }
   ]
 }
