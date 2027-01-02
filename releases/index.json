@@ -1252,6 +1252,17 @@
         "Keine unnoetigen Neuverbindungen beim regelmaessigen Abgleich",
         "Keine irrefuehrende Fehlermeldung mehr beim Schluesselabruf"
       ]
+    },
+    {
+      "version": "0.9.3-alpha.90",
+      "summary": "monKey Bridge - Version: 0.9.3-20.1.90 · Alpha (Build 90; technische Kennung 0.9.3-alpha.90, Commit 71c9c958). Selbstaendige Uebernahme einer neuen IP-Adresse bei gleichem Hersteller und gleicher Seriennummer (WolfVision), mehrere MAC-Adressen je Geraet, Identitaetsanzeige in der Suche, Suche in grossen Netzen. Der Erlaubnisschalter fuer die Geraetefernsteuerung gilt jetzt fuer alle Geraetebefehle aus dem Cockpit. Datenbank: eine zusaetzliche Spalte, Rueckweg auf Build 89 an einer Kopie geprueft. Quellcode der Agent-Programme und Trust unveraendert gegenueber Build 89. Signiert ueber den regulaeren S-222-Weg (dev-2026-09), zwei unabhaengige Bauten bytegleich, Tests auf Zielhardware 5346 bestanden, 0 Fehlschlaege. Update und Rollback auf dem Geraet stehen noch aus. Angebot ausschliesslich fuer .222 ueber channels/devices/06GS3VRQ5WVTWT5T3J25A95FP4.json.",
+      "features": [
+        "Neue IP-Adresse eines Geraets wird selbstaendig uebernommen (WolfVision)",
+        "Mehrere MAC-Adressen je Geraet (LAN und WLAN)",
+        "Suche zeigt: Identitaet bestaetigt, unbestaetigt oder widerspruechlich",
+        "Suche in grossen Netzen",
+        "Geraetebefehle aus dem Cockpit nur noch bei eingeschalteter Geraetefernsteuerung im Portal"
+      ]
     }
   ]
 }
